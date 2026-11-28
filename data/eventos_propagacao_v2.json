@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-11-27T19:28:03.421677+00:00",
+  "gerado_em_utc": "2026-11-28T18:15:09.883208+00:00",
   "versao": 2,
   "status": "experimental",
   "metodo": "Detector por mudança de estado. Uma alta começa após três observações consecutivas com variação de 24 horas >= 3 cm e termina somente após quatro observações consecutivas com variação de 24 horas <= 1 cm.",
@@ -1168,7 +1168,7 @@
     },
     "14330000": {
       "nome": "Curicuriari",
-      "quantidade": 47,
+      "quantidade": 48,
       "eventos": [
         {
           "inicio": "2023-10-18 12:00:00",
@@ -1592,6 +1592,15 @@
           "variacao_inicial_cm": 4.0,
           "variacao_maxima_24h_cm": 9.0,
           "aberto": false
+        },
+        {
+          "inicio": "2026-11-27 12:00:00",
+          "fim": null,
+          "duracao_h": null,
+          "duracao_dias": null,
+          "variacao_inicial_cm": 3.0,
+          "variacao_maxima_24h_cm": 4.0,
+          "aberto": true
         }
       ]
     },
@@ -2389,10 +2398,10 @@
       "nome_origem": "Curicuriari",
       "destino": "14480002",
       "nome_destino": "Barcelos",
-      "eventos_montante": 47,
+      "eventos_montante": 48,
       "eventos_barcelos": 19,
       "eventos_correspondentes": 13,
-      "taxa_correspondencia": 0.277,
+      "taxa_correspondencia": 0.271,
       "eventos": [
         {
           "inicio_montante": "2023-12-08 00:00:00",

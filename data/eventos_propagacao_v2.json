@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-02T07:58:33.656529+00:00",
+  "gerado_em_utc": "2026-12-03T12:36:57.276774+00:00",
   "versao": 2,
   "status": "experimental",
   "metodo": "Detector por mudança de estado. Uma alta começa após três observações consecutivas com variação de 24 horas >= 3 cm e termina somente após quatro observações consecutivas com variação de 24 horas <= 1 cm.",
@@ -1617,14 +1617,14 @@
           "duracao_h": null,
           "duracao_dias": null,
           "variacao_inicial_cm": 3.0,
-          "variacao_maxima_24h_cm": 13.0,
+          "variacao_maxima_24h_cm": 18.0,
           "aberto": true
         }
       ]
     },
     "14420000": {
       "nome": "Serrinha",
-      "quantidade": 42,
+      "quantidade": 43,
       "eventos": [
         {
           "inicio": "2023-10-19 18:00:00",
@@ -2003,6 +2003,15 @@
           "variacao_inicial_cm": 3.0,
           "variacao_maxima_24h_cm": 4.0,
           "aberto": false
+        },
+        {
+          "inicio": "2026-12-02 18:00:00",
+          "fim": null,
+          "duracao_h": null,
+          "duracao_dias": null,
+          "variacao_inicial_cm": 3.0,
+          "variacao_maxima_24h_cm": 4.0,
+          "aberto": true
         }
       ]
     },
@@ -2190,10 +2199,10 @@
       "nome_origem": "Serrinha",
       "destino": "14480002",
       "nome_destino": "Barcelos",
-      "eventos_montante": 42,
+      "eventos_montante": 43,
       "eventos_barcelos": 19,
       "eventos_correspondentes": 17,
-      "taxa_correspondencia": 0.405,
+      "taxa_correspondencia": 0.395,
       "eventos": [
         {
           "inicio_montante": "2023-12-11 06:00:00",

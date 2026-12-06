@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-05T18:46:25.572080+00:00",
+  "gerado_em_utc": "2026-12-06T18:45:15.053908+00:00",
   "versao": 2,
   "status": "experimental",
   "metodo": "Detector por mudança de estado. Uma alta começa após três observações consecutivas com variação de 24 horas >= 3 cm e termina somente após quatro observações consecutivas com variação de 24 horas <= 1 cm.",
@@ -1179,7 +1179,7 @@
           "duracao_h": null,
           "duracao_dias": null,
           "variacao_inicial_cm": 8.0,
-          "variacao_maxima_24h_cm": 23.0,
+          "variacao_maxima_24h_cm": 27.5,
           "aberto": true
         }
       ]
@@ -2010,14 +2010,14 @@
           "duracao_h": null,
           "duracao_dias": null,
           "variacao_inicial_cm": 3.0,
-          "variacao_maxima_24h_cm": 11.0,
+          "variacao_maxima_24h_cm": 14.0,
           "aberto": true
         }
       ]
     },
     "14480002": {
       "nome": "Barcelos",
-      "quantidade": 19,
+      "quantidade": 20,
       "eventos": [
         {
           "inicio": "2023-12-14 12:00:00",
@@ -2189,6 +2189,15 @@
           "variacao_inicial_cm": 4.0,
           "variacao_maxima_24h_cm": 18.0,
           "aberto": false
+        },
+        {
+          "inicio": "2026-12-05 12:00:00",
+          "fim": null,
+          "duracao_h": null,
+          "duracao_dias": null,
+          "variacao_inicial_cm": 4.0,
+          "variacao_maxima_24h_cm": 5.0,
+          "aberto": true
         }
       ]
     }
@@ -2200,9 +2209,9 @@
       "destino": "14480002",
       "nome_destino": "Barcelos",
       "eventos_montante": 43,
-      "eventos_barcelos": 19,
-      "eventos_correspondentes": 17,
-      "taxa_correspondencia": 0.395,
+      "eventos_barcelos": 20,
+      "eventos_correspondentes": 18,
+      "taxa_correspondencia": 0.419,
       "eventos": [
         {
           "inicio_montante": "2023-12-11 06:00:00",
@@ -2407,14 +2416,26 @@
           "variacao_maxima_montante_cm": 29.5,
           "variacao_inicial_barcelos_cm": 4.5,
           "variacao_maxima_barcelos_cm": 4.5
+        },
+        {
+          "inicio_montante": "2026-12-02 18:00:00",
+          "fim_montante": null,
+          "inicio_barcelos": "2026-12-05 12:00:00",
+          "fim_barcelos": null,
+          "defasagem_h": 66.0,
+          "defasagem_dias": 2.75,
+          "variacao_inicial_montante_cm": 3.0,
+          "variacao_maxima_montante_cm": 14.0,
+          "variacao_inicial_barcelos_cm": 4.0,
+          "variacao_maxima_barcelos_cm": 5.0
         }
       ],
       "mediana_h": 90.0,
       "mediana_dias": 3.75,
       "q25_h": 66.0,
-      "q75_h": 102.0,
+      "q75_h": 100.5,
       "q25_dias": 2.75,
-      "q75_dias": 4.25,
+      "q75_dias": 4.19,
       "min_h": 54.0,
       "max_h": 180.0,
       "min_dias": 2.25,
@@ -2426,9 +2447,9 @@
       "destino": "14480002",
       "nome_destino": "Barcelos",
       "eventos_montante": 48,
-      "eventos_barcelos": 19,
-      "eventos_correspondentes": 13,
-      "taxa_correspondencia": 0.271,
+      "eventos_barcelos": 20,
+      "eventos_correspondentes": 14,
+      "taxa_correspondencia": 0.292,
       "eventos": [
         {
           "inicio_montante": "2023-12-08 00:00:00",
@@ -2585,14 +2606,26 @@
           "variacao_maxima_montante_cm": 16.0,
           "variacao_inicial_barcelos_cm": 3.0,
           "variacao_maxima_barcelos_cm": 8.0
+        },
+        {
+          "inicio_montante": "2026-11-27 12:00:00",
+          "fim_montante": null,
+          "inicio_barcelos": "2026-12-05 12:00:00",
+          "fim_barcelos": null,
+          "defasagem_h": 192.0,
+          "defasagem_dias": 8.0,
+          "variacao_inicial_montante_cm": 3.0,
+          "variacao_maxima_montante_cm": 18.0,
+          "variacao_inicial_barcelos_cm": 4.0,
+          "variacao_maxima_barcelos_cm": 5.0
         }
       ],
-      "mediana_h": 180.0,
-      "mediana_dias": 7.5,
-      "q25_h": 138.0,
-      "q75_h": 228.0,
-      "q25_dias": 5.75,
-      "q75_dias": 9.5,
+      "mediana_h": 186.0,
+      "mediana_dias": 7.75,
+      "q25_h": 142.5,
+      "q75_h": 225.0,
+      "q25_dias": 5.94,
+      "q75_dias": 9.38,
       "min_h": 78.0,
       "max_h": 270.0,
       "min_dias": 3.25,
@@ -2604,9 +2637,9 @@
       "destino": "14480002",
       "nome_destino": "Barcelos",
       "eventos_montante": 72,
-      "eventos_barcelos": 19,
-      "eventos_correspondentes": 15,
-      "taxa_correspondencia": 0.208,
+      "eventos_barcelos": 20,
+      "eventos_correspondentes": 16,
+      "taxa_correspondencia": 0.222,
       "eventos": [
         {
           "inicio_montante": "2023-12-06 12:00:00",
@@ -2787,14 +2820,26 @@
           "variacao_maxima_montante_cm": 49.2,
           "variacao_inicial_barcelos_cm": 4.0,
           "variacao_maxima_barcelos_cm": 18.0
+        },
+        {
+          "inicio_montante": "2026-11-24 06:00:00",
+          "fim_montante": "2026-11-28 00:00:00",
+          "inicio_barcelos": "2026-12-05 12:00:00",
+          "fim_barcelos": null,
+          "defasagem_h": 270.0,
+          "defasagem_dias": 11.25,
+          "variacao_inicial_montante_cm": 5.0,
+          "variacao_maxima_montante_cm": 11.5,
+          "variacao_inicial_barcelos_cm": 4.0,
+          "variacao_maxima_barcelos_cm": 5.0
         }
       ],
-      "mediana_h": 222.0,
-      "mediana_dias": 9.25,
-      "q25_h": 183.0,
-      "q75_h": 255.0,
-      "q25_dias": 7.62,
-      "q75_dias": 10.62,
+      "mediana_h": 225.0,
+      "mediana_dias": 9.38,
+      "q25_h": 187.5,
+      "q75_h": 270.0,
+      "q25_dias": 7.81,
+      "q75_dias": 11.25,
       "min_h": 108.0,
       "max_h": 378.0,
       "min_dias": 4.5,
@@ -2806,9 +2851,9 @@
       "destino": "14480002",
       "nome_destino": "Barcelos",
       "eventos_montante": 57,
-      "eventos_barcelos": 19,
-      "eventos_correspondentes": 13,
-      "taxa_correspondencia": 0.228,
+      "eventos_barcelos": 20,
+      "eventos_correspondentes": 14,
+      "taxa_correspondencia": 0.246,
       "eventos": [
         {
           "inicio_montante": "2023-11-25 06:00:00",
@@ -2965,14 +3010,26 @@
           "variacao_maxima_montante_cm": 18.5,
           "variacao_inicial_barcelos_cm": 10.0,
           "variacao_maxima_barcelos_cm": 15.0
+        },
+        {
+          "inicio_montante": "2026-11-24 00:00:00",
+          "fim_montante": "2026-11-28 06:00:00",
+          "inicio_barcelos": "2026-12-05 12:00:00",
+          "fim_barcelos": null,
+          "defasagem_h": 276.0,
+          "defasagem_dias": 11.5,
+          "variacao_inicial_montante_cm": 3.0,
+          "variacao_maxima_montante_cm": 8.0,
+          "variacao_inicial_barcelos_cm": 4.0,
+          "variacao_maxima_barcelos_cm": 5.0
         }
       ],
-      "mediana_h": 318.0,
-      "mediana_dias": 13.25,
-      "q25_h": 234.0,
-      "q75_h": 438.0,
-      "q25_dias": 9.75,
-      "q75_dias": 18.25,
+      "mediana_h": 306.0,
+      "mediana_dias": 12.75,
+      "q25_h": 244.5,
+      "q75_h": 423.0,
+      "q25_dias": 10.19,
+      "q75_dias": 17.62,
       "min_h": 120.0,
       "max_h": 468.0,
       "min_dias": 5.0,

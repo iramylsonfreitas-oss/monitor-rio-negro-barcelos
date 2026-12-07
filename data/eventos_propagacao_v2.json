@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-06T18:45:15.053908+00:00",
+  "gerado_em_utc": "2026-12-07T23:50:12.072760+00:00",
   "versao": 2,
   "status": "experimental",
   "metodo": "Detector por mudança de estado. Uma alta começa após três observações consecutivas com variação de 24 horas >= 3 cm e termina somente após quatro observações consecutivas com variação de 24 horas <= 1 cm.",
@@ -525,7 +525,7 @@
           "duracao_h": null,
           "duracao_dias": null,
           "variacao_inicial_cm": 5.0,
-          "variacao_maxima_24h_cm": 11.0,
+          "variacao_maxima_24h_cm": 26.5,
           "aberto": true
         }
       ]
@@ -1617,7 +1617,7 @@
           "duracao_h": null,
           "duracao_dias": null,
           "variacao_inicial_cm": 3.0,
-          "variacao_maxima_24h_cm": 18.0,
+          "variacao_maxima_24h_cm": 20.0,
           "aberto": true
         }
       ]
@@ -2196,7 +2196,7 @@
           "duracao_h": null,
           "duracao_dias": null,
           "variacao_inicial_cm": 4.0,
-          "variacao_maxima_24h_cm": 5.0,
+          "variacao_maxima_24h_cm": 7.0,
           "aberto": true
         }
       ]
@@ -2427,7 +2427,7 @@
           "variacao_inicial_montante_cm": 3.0,
           "variacao_maxima_montante_cm": 14.0,
           "variacao_inicial_barcelos_cm": 4.0,
-          "variacao_maxima_barcelos_cm": 5.0
+          "variacao_maxima_barcelos_cm": 7.0
         }
       ],
       "mediana_h": 90.0,
@@ -2615,9 +2615,9 @@
           "defasagem_h": 192.0,
           "defasagem_dias": 8.0,
           "variacao_inicial_montante_cm": 3.0,
-          "variacao_maxima_montante_cm": 18.0,
+          "variacao_maxima_montante_cm": 20.0,
           "variacao_inicial_barcelos_cm": 4.0,
-          "variacao_maxima_barcelos_cm": 5.0
+          "variacao_maxima_barcelos_cm": 7.0
         }
       ],
       "mediana_h": 186.0,
@@ -2831,7 +2831,7 @@
           "variacao_inicial_montante_cm": 5.0,
           "variacao_maxima_montante_cm": 11.5,
           "variacao_inicial_barcelos_cm": 4.0,
-          "variacao_maxima_barcelos_cm": 5.0
+          "variacao_maxima_barcelos_cm": 7.0
         }
       ],
       "mediana_h": 225.0,
@@ -3021,7 +3021,7 @@
           "variacao_inicial_montante_cm": 3.0,
           "variacao_maxima_montante_cm": 8.0,
           "variacao_inicial_barcelos_cm": 4.0,
-          "variacao_maxima_barcelos_cm": 5.0
+          "variacao_maxima_barcelos_cm": 7.0
         }
       ],
       "mediana_h": 306.0,

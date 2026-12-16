@@ -3,7 +3,7 @@
   "nome": "Barcelos",
   "unidade": "m",
   "agregacao": "mediana diária dos níveis horários",
-  "gerado_em_utc": "2026-12-15T07:39:52.036292+00:00",
+  "gerado_em_utc": "2026-12-16T04:46:31.044724+00:00",
   "anos": [
     "2023",
     "2024",
@@ -33,9 +33,9 @@
       "nivel_max_m": 9.72
     },
     "2026": {
-      "dias_disponiveis": 331,
+      "dias_disponiveis": 332,
       "primeira_data": "2026-01-01",
-      "ultima_data": "2026-12-15",
+      "ultima_data": "2026-12-16",
       "nivel_min_m": 2.51,
       "nivel_max_m": 9.401
     }
@@ -7011,8 +7011,14 @@
       {
         "data": "2026-12-15",
         "dia_mes": "12-15",
-        "nivel_m": 3.205,
-        "amostras_horarias": 4
+        "nivel_m": 3.25,
+        "amostras_horarias": 24
+      },
+      {
+        "data": "2026-12-16",
+        "dia_mes": "12-16",
+        "nivel_m": 3.28,
+        "amostras_horarias": 1
       }
     ]
   }

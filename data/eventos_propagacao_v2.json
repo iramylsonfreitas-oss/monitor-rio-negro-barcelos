@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-17T16:33:58.155725+00:00",
+  "gerado_em_utc": "2026-12-19T15:28:21.819947+00:00",
   "versao": 2,
   "status": "experimental",
   "metodo": "Detector por mudança de estado. Uma alta começa após três observações consecutivas com variação de 24 horas >= 3 cm e termina somente após quatro observações consecutivas com variação de 24 horas <= 1 cm.",
@@ -2006,12 +2006,12 @@
         },
         {
           "inicio": "2026-12-02 18:00:00",
-          "fim": null,
-          "duracao_h": null,
-          "duracao_dias": null,
+          "fim": "2026-12-16 18:00:00",
+          "duracao_h": 336.0,
+          "duracao_dias": 14.0,
           "variacao_inicial_cm": 3.0,
           "variacao_maxima_24h_cm": 17.0,
-          "aberto": true
+          "aberto": false
         }
       ]
     },
@@ -2419,7 +2419,7 @@
         },
         {
           "inicio_montante": "2026-12-02 18:00:00",
-          "fim_montante": null,
+          "fim_montante": "2026-12-16 18:00:00",
           "inicio_barcelos": "2026-12-05 12:00:00",
           "fim_barcelos": null,
           "defasagem_h": 66.0,

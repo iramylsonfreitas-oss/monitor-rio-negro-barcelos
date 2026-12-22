@@ -1,13 +1,13 @@
 {
-  "gerado_em_utc": "2026-12-21T19:49:03.204499+00:00",
+  "gerado_em_utc": "2026-12-22T17:35:02.997075+00:00",
   "metodo": "Correlação de Pearson entre variações horárias acumuladas de 24 horas, testando defasagens em passos de 6 horas.",
   "status": "experimental",
   "uso": "Diagnóstico histórico exploratório. Não representa previsão hidrológica nem confirma repiquete.",
   "cobertura_historica": {
     "inicio_manaus": "2023-09-24 00:00:00",
-    "fim_manaus": "2026-12-21 15:00:00",
-    "horas": 28431.0,
-    "dias": 1184.6
+    "fim_manaus": "2026-12-22 13:00:00",
+    "horas": 28453.0,
+    "dias": 1185.5
   },
   "pares": [
     {
@@ -20,7 +20,7 @@
       "melhor_defasagem_dias": 4.5,
       "correlacao": 0.815,
       "forca_correlacao": "alta",
-      "amostras": 21018,
+      "amostras": 21040,
       "passo_testado_h": 6,
       "defasagem_maxima_testada_h": 168
     },
@@ -34,7 +34,7 @@
       "melhor_defasagem_dias": 7.25,
       "correlacao": 0.73,
       "forca_correlacao": "alta",
-      "amostras": 17439,
+      "amostras": 17460,
       "passo_testado_h": 6,
       "defasagem_maxima_testada_h": 240
     },
@@ -48,7 +48,7 @@
       "melhor_defasagem_dias": 9.5,
       "correlacao": 0.486,
       "forca_correlacao": "baixa",
-      "amostras": 20761,
+      "amostras": 20783,
       "passo_testado_h": 6,
       "defasagem_maxima_testada_h": 336
     },
@@ -62,7 +62,7 @@
       "melhor_defasagem_dias": 8.75,
       "correlacao": 0.644,
       "forca_correlacao": "moderada",
-      "amostras": 19751,
+      "amostras": 19773,
       "passo_testado_h": 6,
       "defasagem_maxima_testada_h": 480
     }
@@ -71,57 +71,57 @@
     {
       "estacao": "14110000",
       "nome": "Cucuí",
-      "nivel_m": 14.08,
-      "variacao_6h_cm": -6.0,
-      "variacao_24h_cm": -24.0,
-      "variacao_72h_cm": -77.0,
-      "variacao_7d_cm": -154.0,
+      "nivel_m": 13.9,
+      "variacao_6h_cm": -5.0,
+      "variacao_24h_cm": -20.0,
+      "variacao_72h_cm": -70.0,
+      "variacao_7d_cm": -162.0,
       "tendencia": "descendo",
-      "data_medicao_manaus": "2026-12-21 15:15:00"
+      "data_medicao_manaus": "2026-12-22 13:15:00"
     },
     {
       "estacao": "14280001",
       "nome": "Taracuá",
-      "nivel_m": 12.12,
+      "nivel_m": 12.16,
       "variacao_6h_cm": 1.0,
-      "variacao_24h_cm": 0.0,
-      "variacao_72h_cm": -29.0,
-      "variacao_7d_cm": -86.0,
+      "variacao_24h_cm": 5.0,
+      "variacao_72h_cm": -9.0,
+      "variacao_7d_cm": -75.0,
       "tendencia": "subindo",
-      "data_medicao_manaus": "2026-12-21 15:15:00"
+      "data_medicao_manaus": "2026-12-22 13:15:00"
     },
     {
       "estacao": "14330000",
       "nome": "Curicuriari",
-      "nivel_m": 8.37,
+      "nivel_m": 8.12,
       "variacao_6h_cm": -7.0,
       "variacao_24h_cm": -27.0,
-      "variacao_72h_cm": -75.0,
-      "variacao_7d_cm": -113.0,
+      "variacao_72h_cm": -80.0,
+      "variacao_7d_cm": -136.0,
       "tendencia": "descendo",
-      "data_medicao_manaus": "2026-12-21 14:45:00"
+      "data_medicao_manaus": "2026-12-22 12:45:00"
     },
     {
       "estacao": "14420000",
       "nome": "Serrinha",
-      "nivel_m": 6.05,
-      "variacao_6h_cm": -3.0,
-      "variacao_24h_cm": -11.0,
-      "variacao_72h_cm": -25.0,
-      "variacao_7d_cm": -21.0,
+      "nivel_m": 5.92,
+      "variacao_6h_cm": -4.0,
+      "variacao_24h_cm": -14.0,
+      "variacao_72h_cm": -33.0,
+      "variacao_7d_cm": -39.0,
       "tendencia": "descendo",
-      "data_medicao_manaus": "2026-12-21 14:30:00"
+      "data_medicao_manaus": "2026-12-22 12:30:00"
     },
     {
       "estacao": "14480002",
       "nome": "Barcelos",
-      "nivel_m": 3.51,
+      "nivel_m": 3.5,
       "variacao_6h_cm": 0.0,
-      "variacao_24h_cm": 1.0,
-      "variacao_72h_cm": 7.0,
-      "variacao_7d_cm": 34.0,
+      "variacao_24h_cm": -1.0,
+      "variacao_72h_cm": 2.0,
+      "variacao_7d_cm": 25.0,
       "tendencia": "estavel",
-      "data_medicao_manaus": "2026-12-21 15:00:00"
+      "data_medicao_manaus": "2026-12-22 13:00:00"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "gerado_em_utc": "2026-12-24T17:16:12.976260+00:00",
+  "gerado_em_utc": "2026-12-25T17:14:37.377457+00:00",
   "metodo": "Correlação de Pearson entre variações horárias acumuladas de 24 horas, testando defasagens em passos de 6 horas.",
   "status": "experimental",
   "uso": "Diagnóstico histórico exploratório. Não representa previsão hidrológica nem confirma repiquete.",
   "cobertura_historica": {
     "inicio_manaus": "2023-09-24 00:00:00",
-    "fim_manaus": "2026-12-24 13:00:00",
-    "horas": 28501.0,
-    "dias": 1187.5
+    "fim_manaus": "2026-12-25 13:00:00",
+    "horas": 28525.0,
+    "dias": 1188.5
   },
   "pares": [
     {
@@ -20,7 +20,7 @@
       "melhor_defasagem_dias": 4.5,
       "correlacao": 0.816,
       "forca_correlacao": "alta",
-      "amostras": 21088,
+      "amostras": 21112,
       "passo_testado_h": 6,
       "defasagem_maxima_testada_h": 168
     },
@@ -32,9 +32,9 @@
       "resultado": "exploratorio",
       "melhor_defasagem_h": 174,
       "melhor_defasagem_dias": 7.25,
-      "correlacao": 0.73,
+      "correlacao": 0.731,
       "forca_correlacao": "alta",
-      "amostras": 17508,
+      "amostras": 17532,
       "passo_testado_h": 6,
       "defasagem_maxima_testada_h": 240
     },
@@ -46,9 +46,9 @@
       "resultado": "exploratorio",
       "melhor_defasagem_h": 228,
       "melhor_defasagem_dias": 9.5,
-      "correlacao": 0.486,
+      "correlacao": 0.487,
       "forca_correlacao": "baixa",
-      "amostras": 20831,
+      "amostras": 20855,
       "passo_testado_h": 6,
       "defasagem_maxima_testada_h": 336
     },
@@ -60,9 +60,9 @@
       "resultado": "exploratorio",
       "melhor_defasagem_h": 210,
       "melhor_defasagem_dias": 8.75,
-      "correlacao": 0.644,
+      "correlacao": 0.645,
       "forca_correlacao": "moderada",
-      "amostras": 19821,
+      "amostras": 19845,
       "passo_testado_h": 6,
       "defasagem_maxima_testada_h": 480
     }
@@ -71,57 +71,57 @@
     {
       "estacao": "14110000",
       "nome": "Cucuí",
-      "nivel_m": 13.59,
-      "variacao_6h_cm": -3.0,
-      "variacao_24h_cm": -14.0,
-      "variacao_72h_cm": -52.0,
-      "variacao_7d_cm": -154.0,
-      "tendencia": "descendo",
-      "data_medicao_manaus": "2026-12-24 12:15:00"
+      "nivel_m": 13.51,
+      "variacao_6h_cm": 0.0,
+      "variacao_24h_cm": -8.0,
+      "variacao_72h_cm": -40.0,
+      "variacao_7d_cm": -136.0,
+      "tendencia": "estavel",
+      "data_medicao_manaus": "2026-12-25 12:15:00"
     },
     {
       "estacao": "14280001",
       "nome": "Taracuá",
-      "nivel_m": 12.13,
-      "variacao_6h_cm": -2.0,
-      "variacao_24h_cm": -4.0,
-      "variacao_72h_cm": 2.0,
-      "variacao_7d_cm": -50.0,
-      "tendencia": "descendo",
-      "data_medicao_manaus": "2026-12-24 12:15:00"
+      "nivel_m": 12.11,
+      "variacao_6h_cm": 0.0,
+      "variacao_24h_cm": -2.0,
+      "variacao_72h_cm": -4.0,
+      "variacao_7d_cm": -33.0,
+      "tendencia": "estavel",
+      "data_medicao_manaus": "2026-12-25 12:15:00"
     },
     {
       "estacao": "14330000",
       "nome": "Curicuriari",
-      "nivel_m": 7.75,
+      "nivel_m": 7.61,
       "variacao_6h_cm": -4.0,
-      "variacao_24h_cm": -16.0,
-      "variacao_72h_cm": -64.0,
-      "variacao_7d_cm": -155.0,
+      "variacao_24h_cm": -14.0,
+      "variacao_72h_cm": -51.0,
+      "variacao_7d_cm": -153.0,
       "tendencia": "descendo",
-      "data_medicao_manaus": "2026-12-24 12:45:00"
+      "data_medicao_manaus": "2026-12-25 12:45:00"
     },
     {
       "estacao": "14420000",
       "nome": "Serrinha",
-      "nivel_m": 5.62,
-      "variacao_6h_cm": -3.0,
-      "variacao_24h_cm": -15.0,
-      "variacao_72h_cm": -44.0,
-      "variacao_7d_cm": -71.0,
+      "nivel_m": 5.45,
+      "variacao_6h_cm": -4.0,
+      "variacao_24h_cm": -17.0,
+      "variacao_72h_cm": -47.0,
+      "variacao_7d_cm": -86.0,
       "tendencia": "descendo",
-      "data_medicao_manaus": "2026-12-24 12:30:00"
+      "data_medicao_manaus": "2026-12-25 12:30:00"
     },
     {
       "estacao": "14480002",
       "nome": "Barcelos",
-      "nivel_m": 3.43,
+      "nivel_m": 3.37,
       "variacao_6h_cm": -2.0,
-      "variacao_24h_cm": -4.0,
-      "variacao_72h_cm": -8.0,
-      "variacao_7d_cm": 4.0,
+      "variacao_24h_cm": -6.0,
+      "variacao_72h_cm": -13.0,
+      "variacao_7d_cm": -7.0,
       "tendencia": "descendo",
-      "data_medicao_manaus": "2026-12-24 13:00:00"
+      "data_medicao_manaus": "2026-12-25 13:00:00"
     }
   ]
 }

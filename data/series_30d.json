@@ -1,773 +1,5 @@
 [
   {
-    "data_medicao": "2026-11-27 00:00:00.0",
-    "data_medicao_manaus": "2026-11-26 23:00:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.79"
-  },
-  {
-    "data_medicao": "2026-11-27 00:15:00.0",
-    "data_medicao_manaus": "2026-11-26 23:15:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.79"
-  },
-  {
-    "data_medicao": "2026-11-27 00:30:00.0",
-    "data_medicao_manaus": "2026-11-26 23:30:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.793"
-  },
-  {
-    "data_medicao": "2026-11-27 00:45:00.0",
-    "data_medicao_manaus": "2026-11-26 23:45:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.793"
-  },
-  {
-    "data_medicao": "2026-11-27 01:00:00.0",
-    "data_medicao_manaus": "2026-11-27 00:00:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.793"
-  },
-  {
-    "data_medicao": "2026-11-27 01:15:00.0",
-    "data_medicao_manaus": "2026-11-27 00:15:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.793"
-  },
-  {
-    "data_medicao": "2026-11-27 01:30:00.0",
-    "data_medicao_manaus": "2026-11-27 00:30:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.797"
-  },
-  {
-    "data_medicao": "2026-11-27 01:45:00.0",
-    "data_medicao_manaus": "2026-11-27 00:45:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.8"
-  },
-  {
-    "data_medicao": "2026-11-27 02:00:00.0",
-    "data_medicao_manaus": "2026-11-27 01:00:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.8"
-  },
-  {
-    "data_medicao": "2026-11-27 02:15:00.0",
-    "data_medicao_manaus": "2026-11-27 01:15:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.8"
-  },
-  {
-    "data_medicao": "2026-11-27 02:30:00.0",
-    "data_medicao_manaus": "2026-11-27 01:30:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.803"
-  },
-  {
-    "data_medicao": "2026-11-27 02:45:00.0",
-    "data_medicao_manaus": "2026-11-27 01:45:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.803"
-  },
-  {
-    "data_medicao": "2026-11-27 03:00:00.0",
-    "data_medicao_manaus": "2026-11-27 02:00:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.803"
-  },
-  {
-    "data_medicao": "2026-11-27 03:15:00.0",
-    "data_medicao_manaus": "2026-11-27 02:15:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.807"
-  },
-  {
-    "data_medicao": "2026-11-27 03:30:00.0",
-    "data_medicao_manaus": "2026-11-27 02:30:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.81"
-  },
-  {
-    "data_medicao": "2026-11-27 03:45:00.0",
-    "data_medicao_manaus": "2026-11-27 02:45:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.81"
-  },
-  {
-    "data_medicao": "2026-11-27 04:00:00.0",
-    "data_medicao_manaus": "2026-11-27 03:00:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.81"
-  },
-  {
-    "data_medicao": "2026-11-27 04:15:00.0",
-    "data_medicao_manaus": "2026-11-27 03:15:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.81"
-  },
-  {
-    "data_medicao": "2026-11-27 04:30:00.0",
-    "data_medicao_manaus": "2026-11-27 03:30:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.813"
-  },
-  {
-    "data_medicao": "2026-11-27 04:45:00.0",
-    "data_medicao_manaus": "2026-11-27 03:45:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.813"
-  },
-  {
-    "data_medicao": "2026-11-27 05:00:00.0",
-    "data_medicao_manaus": "2026-11-27 04:00:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.817"
-  },
-  {
-    "data_medicao": "2026-11-27 05:15:00.0",
-    "data_medicao_manaus": "2026-11-27 04:15:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.817"
-  },
-  {
-    "data_medicao": "2026-11-27 05:30:00.0",
-    "data_medicao_manaus": "2026-11-27 04:30:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.82"
-  },
-  {
-    "data_medicao": "2026-11-27 05:45:00.0",
-    "data_medicao_manaus": "2026-11-27 04:45:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.82"
-  },
-  {
-    "data_medicao": "2026-11-27 06:00:00.0",
-    "data_medicao_manaus": "2026-11-27 05:00:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.82"
-  },
-  {
-    "data_medicao": "2026-11-27 06:15:00.0",
-    "data_medicao_manaus": "2026-11-27 05:15:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.82"
-  },
-  {
-    "data_medicao": "2026-11-27 06:30:00.0",
-    "data_medicao_manaus": "2026-11-27 05:30:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.823"
-  },
-  {
-    "data_medicao": "2026-11-27 06:45:00.0",
-    "data_medicao_manaus": "2026-11-27 05:45:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.827"
-  },
-  {
-    "data_medicao": "2026-11-27 07:00:00.0",
-    "data_medicao_manaus": "2026-11-27 06:00:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.827"
-  },
-  {
-    "data_medicao": "2026-11-27 07:15:00.0",
-    "data_medicao_manaus": "2026-11-27 06:15:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.83"
-  },
-  {
-    "data_medicao": "2026-11-27 07:30:00.0",
-    "data_medicao_manaus": "2026-11-27 06:30:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.833"
-  },
-  {
-    "data_medicao": "2026-11-27 07:45:00.0",
-    "data_medicao_manaus": "2026-11-27 06:45:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.85"
-  },
-  {
-    "data_medicao": "2026-11-27 08:00:00.0",
-    "data_medicao_manaus": "2026-11-27 07:00:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.853"
-  },
-  {
-    "data_medicao": "2026-11-27 08:15:00.0",
-    "data_medicao_manaus": "2026-11-27 07:15:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.853"
-  },
-  {
-    "data_medicao": "2026-11-27 08:30:00.0",
-    "data_medicao_manaus": "2026-11-27 07:30:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.857"
-  },
-  {
-    "data_medicao": "2026-11-27 08:45:00.0",
-    "data_medicao_manaus": "2026-11-27 07:45:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.857"
-  },
-  {
-    "data_medicao": "2026-11-27 09:00:00.0",
-    "data_medicao_manaus": "2026-11-27 08:00:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.857"
-  },
-  {
-    "data_medicao": "2026-11-27 09:15:00.0",
-    "data_medicao_manaus": "2026-11-27 08:15:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.86"
-  },
-  {
-    "data_medicao": "2026-11-27 09:30:00.0",
-    "data_medicao_manaus": "2026-11-27 08:30:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.863"
-  },
-  {
-    "data_medicao": "2026-11-27 09:45:00.0",
-    "data_medicao_manaus": "2026-11-27 08:45:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.863"
-  },
-  {
-    "data_medicao": "2026-11-27 10:00:00.0",
-    "data_medicao_manaus": "2026-11-27 09:00:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.863"
-  },
-  {
-    "data_medicao": "2026-11-27 10:15:00.0",
-    "data_medicao_manaus": "2026-11-27 09:15:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.863"
-  },
-  {
-    "data_medicao": "2026-11-27 10:30:00.0",
-    "data_medicao_manaus": "2026-11-27 09:30:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.867"
-  },
-  {
-    "data_medicao": "2026-11-27 10:45:00.0",
-    "data_medicao_manaus": "2026-11-27 09:45:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.87"
-  },
-  {
-    "data_medicao": "2026-11-27 11:00:00.0",
-    "data_medicao_manaus": "2026-11-27 10:00:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.87"
-  },
-  {
-    "data_medicao": "2026-11-27 11:15:00.0",
-    "data_medicao_manaus": "2026-11-27 10:15:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.87"
-  },
-  {
-    "data_medicao": "2026-11-27 11:30:00.0",
-    "data_medicao_manaus": "2026-11-27 10:30:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.873"
-  },
-  {
-    "data_medicao": "2026-11-27 11:45:00.0",
-    "data_medicao_manaus": "2026-11-27 10:45:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.877"
-  },
-  {
-    "data_medicao": "2026-11-27 12:00:00.0",
-    "data_medicao_manaus": "2026-11-27 11:00:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.877"
-  },
-  {
-    "data_medicao": "2026-11-27 12:15:00.0",
-    "data_medicao_manaus": "2026-11-27 11:15:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.877"
-  },
-  {
-    "data_medicao": "2026-11-27 12:30:00.0",
-    "data_medicao_manaus": "2026-11-27 11:30:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.88"
-  },
-  {
-    "data_medicao": "2026-11-27 12:45:00.0",
-    "data_medicao_manaus": "2026-11-27 11:45:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.88"
-  },
-  {
-    "data_medicao": "2026-11-27 13:00:00.0",
-    "data_medicao_manaus": "2026-11-27 12:00:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.88"
-  },
-  {
-    "data_medicao": "2026-11-27 13:15:00.0",
-    "data_medicao_manaus": "2026-11-27 12:15:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.883"
-  },
-  {
-    "data_medicao": "2026-11-27 13:30:00.0",
-    "data_medicao_manaus": "2026-11-27 12:30:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.887"
-  },
-  {
-    "data_medicao": "2026-11-27 13:45:00.0",
-    "data_medicao_manaus": "2026-11-27 12:45:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.887"
-  },
-  {
-    "data_medicao": "2026-11-27 14:00:00.0",
-    "data_medicao_manaus": "2026-11-27 13:00:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.887"
-  },
-  {
-    "data_medicao": "2026-11-27 14:15:00.0",
-    "data_medicao_manaus": "2026-11-27 13:15:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.887"
-  },
-  {
-    "data_medicao": "2026-11-27 14:30:00.0",
-    "data_medicao_manaus": "2026-11-27 13:30:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.89"
-  },
-  {
-    "data_medicao": "2026-11-27 14:45:00.0",
-    "data_medicao_manaus": "2026-11-27 13:45:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.89"
-  },
-  {
-    "data_medicao": "2026-11-27 15:00:00.0",
-    "data_medicao_manaus": "2026-11-27 14:00:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.893"
-  },
-  {
-    "data_medicao": "2026-11-27 15:15:00.0",
-    "data_medicao_manaus": "2026-11-27 14:15:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.893"
-  },
-  {
-    "data_medicao": "2026-11-27 15:30:00.0",
-    "data_medicao_manaus": "2026-11-27 14:30:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.897"
-  },
-  {
-    "data_medicao": "2026-11-27 15:45:00.0",
-    "data_medicao_manaus": "2026-11-27 14:45:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.897"
-  },
-  {
-    "data_medicao": "2026-11-27 16:00:00.0",
-    "data_medicao_manaus": "2026-11-27 15:00:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.897"
-  },
-  {
-    "data_medicao": "2026-11-27 16:15:00.0",
-    "data_medicao_manaus": "2026-11-27 15:15:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.9"
-  },
-  {
-    "data_medicao": "2026-11-27 16:30:00.0",
-    "data_medicao_manaus": "2026-11-27 15:30:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.903"
-  },
-  {
-    "data_medicao": "2026-11-27 16:45:00.0",
-    "data_medicao_manaus": "2026-11-27 15:45:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.903"
-  },
-  {
-    "data_medicao": "2026-11-27 17:00:00.0",
-    "data_medicao_manaus": "2026-11-27 16:00:00",
-    "nivel_cm": 256.0,
-    "nivel_m": 2.56,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.903"
-  },
-  {
-    "data_medicao": "2026-11-27 17:15:00.0",
-    "data_medicao_manaus": "2026-11-27 16:15:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.903"
-  },
-  {
-    "data_medicao": "2026-11-27 17:30:00.0",
-    "data_medicao_manaus": "2026-11-27 16:30:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.907"
-  },
-  {
-    "data_medicao": "2026-11-27 17:45:00.0",
-    "data_medicao_manaus": "2026-11-27 16:45:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.907"
-  },
-  {
-    "data_medicao": "2026-11-27 18:00:00.0",
-    "data_medicao_manaus": "2026-11-27 17:00:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.91"
-  },
-  {
-    "data_medicao": "2026-11-27 18:15:00.0",
-    "data_medicao_manaus": "2026-11-27 17:15:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.91"
-  },
-  {
-    "data_medicao": "2026-11-27 18:30:00.0",
-    "data_medicao_manaus": "2026-11-27 17:30:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.913"
-  },
-  {
-    "data_medicao": "2026-11-27 18:45:00.0",
-    "data_medicao_manaus": "2026-11-27 17:45:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.913"
-  },
-  {
-    "data_medicao": "2026-11-27 19:00:00.0",
-    "data_medicao_manaus": "2026-11-27 18:00:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.913"
-  },
-  {
-    "data_medicao": "2026-11-27 19:15:00.0",
-    "data_medicao_manaus": "2026-11-27 18:15:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.913"
-  },
-  {
-    "data_medicao": "2026-11-27 19:30:00.0",
-    "data_medicao_manaus": "2026-11-27 18:30:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.917"
-  },
-  {
-    "data_medicao": "2026-11-27 19:45:00.0",
-    "data_medicao_manaus": "2026-11-27 18:45:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.92"
-  },
-  {
-    "data_medicao": "2026-11-27 20:00:00.0",
-    "data_medicao_manaus": "2026-11-27 19:00:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.92"
-  },
-  {
-    "data_medicao": "2026-11-27 20:15:00.0",
-    "data_medicao_manaus": "2026-11-27 19:15:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.92"
-  },
-  {
-    "data_medicao": "2026-11-27 20:30:00.0",
-    "data_medicao_manaus": "2026-11-27 19:30:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.923"
-  },
-  {
-    "data_medicao": "2026-11-27 20:45:00.0",
-    "data_medicao_manaus": "2026-11-27 19:45:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.923"
-  },
-  {
-    "data_medicao": "2026-11-27 21:00:00.0",
-    "data_medicao_manaus": "2026-11-27 20:00:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.923"
-  },
-  {
-    "data_medicao": "2026-11-27 21:15:00.0",
-    "data_medicao_manaus": "2026-11-27 20:15:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.927"
-  },
-  {
-    "data_medicao": "2026-11-27 21:30:00.0",
-    "data_medicao_manaus": "2026-11-27 20:30:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.93"
-  },
-  {
-    "data_medicao": "2026-11-27 21:45:00.0",
-    "data_medicao_manaus": "2026-11-27 20:45:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.93"
-  },
-  {
-    "data_medicao": "2026-11-27 22:00:00.0",
-    "data_medicao_manaus": "2026-11-27 21:00:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.93"
-  },
-  {
-    "data_medicao": "2026-11-27 22:15:00.0",
-    "data_medicao_manaus": "2026-11-27 21:15:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.93"
-  },
-  {
-    "data_medicao": "2026-11-27 22:30:00.0",
-    "data_medicao_manaus": "2026-11-27 21:30:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.933"
-  },
-  {
-    "data_medicao": "2026-11-27 22:45:00.0",
-    "data_medicao_manaus": "2026-11-27 21:45:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.933"
-  },
-  {
-    "data_medicao": "2026-11-27 23:00:00.0",
-    "data_medicao_manaus": "2026-11-27 22:00:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.937"
-  },
-  {
-    "data_medicao": "2026-11-27 23:15:00.0",
-    "data_medicao_manaus": "2026-11-27 22:15:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.937"
-  },
-  {
-    "data_medicao": "2026-11-27 23:30:00.0",
-    "data_medicao_manaus": "2026-11-27 22:30:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.94"
-  },
-  {
-    "data_medicao": "2026-11-27 23:45:00.0",
-    "data_medicao_manaus": "2026-11-27 22:45:00",
-    "nivel_cm": 255.0,
-    "nivel_m": 2.55,
-    "status_cota": "0",
-    "data_atualizacao_ana": "2026-12-16 19:06:00.94"
-  },
-  {
     "data_medicao": "2026-11-28 00:00:00.0",
     "data_medicao_manaus": "2026-11-27 23:00:00",
     "nivel_cm": 255.0,
@@ -21894,5 +21126,709 @@
     "nivel_m": 3.37,
     "status_cota": "0",
     "data_atualizacao_ana": "2026-12-25 14:09:09.867"
+  },
+  {
+    "data_medicao": "2026-12-25 14:15:00.0",
+    "data_medicao_manaus": "2026-12-25 13:15:00",
+    "nivel_cm": 337.0,
+    "nivel_m": 3.37,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 15:08:33.38"
+  },
+  {
+    "data_medicao": "2026-12-25 14:30:00.0",
+    "data_medicao_manaus": "2026-12-25 13:30:00",
+    "nivel_cm": 337.0,
+    "nivel_m": 3.37,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 15:08:33.38"
+  },
+  {
+    "data_medicao": "2026-12-25 14:45:00.0",
+    "data_medicao_manaus": "2026-12-25 13:45:00",
+    "nivel_cm": 337.0,
+    "nivel_m": 3.37,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 15:08:33.383"
+  },
+  {
+    "data_medicao": "2026-12-25 15:00:00.0",
+    "data_medicao_manaus": "2026-12-25 14:00:00",
+    "nivel_cm": 337.0,
+    "nivel_m": 3.37,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 15:08:33.387"
+  },
+  {
+    "data_medicao": "2026-12-25 15:15:00.0",
+    "data_medicao_manaus": "2026-12-25 14:15:00",
+    "nivel_cm": 337.0,
+    "nivel_m": 3.37,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 16:08:32.853"
+  },
+  {
+    "data_medicao": "2026-12-25 15:30:00.0",
+    "data_medicao_manaus": "2026-12-25 14:30:00",
+    "nivel_cm": 337.0,
+    "nivel_m": 3.37,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 16:08:32.853"
+  },
+  {
+    "data_medicao": "2026-12-25 15:45:00.0",
+    "data_medicao_manaus": "2026-12-25 14:45:00",
+    "nivel_cm": 337.0,
+    "nivel_m": 3.37,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 16:08:32.857"
+  },
+  {
+    "data_medicao": "2026-12-25 16:00:00.0",
+    "data_medicao_manaus": "2026-12-25 15:00:00",
+    "nivel_cm": 336.0,
+    "nivel_m": 3.36,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 16:08:32.86"
+  },
+  {
+    "data_medicao": "2026-12-25 16:15:00.0",
+    "data_medicao_manaus": "2026-12-25 15:15:00",
+    "nivel_cm": 336.0,
+    "nivel_m": 3.36,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 17:08:33.94"
+  },
+  {
+    "data_medicao": "2026-12-25 16:30:00.0",
+    "data_medicao_manaus": "2026-12-25 15:30:00",
+    "nivel_cm": 336.0,
+    "nivel_m": 3.36,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 17:08:33.943"
+  },
+  {
+    "data_medicao": "2026-12-25 16:45:00.0",
+    "data_medicao_manaus": "2026-12-25 15:45:00",
+    "nivel_cm": 336.0,
+    "nivel_m": 3.36,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 17:08:33.947"
+  },
+  {
+    "data_medicao": "2026-12-25 17:00:00.0",
+    "data_medicao_manaus": "2026-12-25 16:00:00",
+    "nivel_cm": 336.0,
+    "nivel_m": 3.36,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 17:08:33.947"
+  },
+  {
+    "data_medicao": "2026-12-25 17:15:00.0",
+    "data_medicao_manaus": "2026-12-25 16:15:00",
+    "nivel_cm": 336.0,
+    "nivel_m": 3.36,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 18:08:32.687"
+  },
+  {
+    "data_medicao": "2026-12-25 17:30:00.0",
+    "data_medicao_manaus": "2026-12-25 16:30:00",
+    "nivel_cm": 336.0,
+    "nivel_m": 3.36,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 18:08:32.687"
+  },
+  {
+    "data_medicao": "2026-12-25 17:45:00.0",
+    "data_medicao_manaus": "2026-12-25 16:45:00",
+    "nivel_cm": 336.0,
+    "nivel_m": 3.36,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 18:08:32.69"
+  },
+  {
+    "data_medicao": "2026-12-25 18:00:00.0",
+    "data_medicao_manaus": "2026-12-25 17:00:00",
+    "nivel_cm": 336.0,
+    "nivel_m": 3.36,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 18:08:32.69"
+  },
+  {
+    "data_medicao": "2026-12-25 18:15:00.0",
+    "data_medicao_manaus": "2026-12-25 17:15:00",
+    "nivel_cm": 336.0,
+    "nivel_m": 3.36,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 19:08:52.78"
+  },
+  {
+    "data_medicao": "2026-12-25 18:30:00.0",
+    "data_medicao_manaus": "2026-12-25 17:30:00",
+    "nivel_cm": 336.0,
+    "nivel_m": 3.36,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 19:08:52.797"
+  },
+  {
+    "data_medicao": "2026-12-25 18:45:00.0",
+    "data_medicao_manaus": "2026-12-25 17:45:00",
+    "nivel_cm": 336.0,
+    "nivel_m": 3.36,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 19:08:52.813"
+  },
+  {
+    "data_medicao": "2026-12-25 19:00:00.0",
+    "data_medicao_manaus": "2026-12-25 18:00:00",
+    "nivel_cm": 336.0,
+    "nivel_m": 3.36,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 19:08:52.833"
+  },
+  {
+    "data_medicao": "2026-12-25 19:15:00.0",
+    "data_medicao_manaus": "2026-12-25 18:15:00",
+    "nivel_cm": 335.0,
+    "nivel_m": 3.35,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 20:08:33.07"
+  },
+  {
+    "data_medicao": "2026-12-25 19:30:00.0",
+    "data_medicao_manaus": "2026-12-25 18:30:00",
+    "nivel_cm": 336.0,
+    "nivel_m": 3.36,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 20:08:33.077"
+  },
+  {
+    "data_medicao": "2026-12-25 19:45:00.0",
+    "data_medicao_manaus": "2026-12-25 18:45:00",
+    "nivel_cm": 335.0,
+    "nivel_m": 3.35,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 20:08:33.08"
+  },
+  {
+    "data_medicao": "2026-12-25 20:00:00.0",
+    "data_medicao_manaus": "2026-12-25 19:00:00",
+    "nivel_cm": 335.0,
+    "nivel_m": 3.35,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 20:08:33.08"
+  },
+  {
+    "data_medicao": "2026-12-25 20:15:00.0",
+    "data_medicao_manaus": "2026-12-25 19:15:00",
+    "nivel_cm": 335.0,
+    "nivel_m": 3.35,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 21:08:31.967"
+  },
+  {
+    "data_medicao": "2026-12-25 20:30:00.0",
+    "data_medicao_manaus": "2026-12-25 19:30:00",
+    "nivel_cm": 335.0,
+    "nivel_m": 3.35,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 21:08:31.967"
+  },
+  {
+    "data_medicao": "2026-12-25 20:45:00.0",
+    "data_medicao_manaus": "2026-12-25 19:45:00",
+    "nivel_cm": 335.0,
+    "nivel_m": 3.35,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 21:08:31.97"
+  },
+  {
+    "data_medicao": "2026-12-25 21:00:00.0",
+    "data_medicao_manaus": "2026-12-25 20:00:00",
+    "nivel_cm": 335.0,
+    "nivel_m": 3.35,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-25 21:08:31.97"
+  },
+  {
+    "data_medicao": "2026-12-25 22:15:00.0",
+    "data_medicao_manaus": "2026-12-25 21:15:00",
+    "nivel_cm": 335.0,
+    "nivel_m": 3.35,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 00:08:35.213"
+  },
+  {
+    "data_medicao": "2026-12-25 22:30:00.0",
+    "data_medicao_manaus": "2026-12-25 21:30:00",
+    "nivel_cm": 335.0,
+    "nivel_m": 3.35,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 00:08:35.217"
+  },
+  {
+    "data_medicao": "2026-12-25 22:45:00.0",
+    "data_medicao_manaus": "2026-12-25 21:45:00",
+    "nivel_cm": 335.0,
+    "nivel_m": 3.35,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 00:08:35.22"
+  },
+  {
+    "data_medicao": "2026-12-25 23:00:00.0",
+    "data_medicao_manaus": "2026-12-25 22:00:00",
+    "nivel_cm": 334.0,
+    "nivel_m": 3.34,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 00:08:35.223"
+  },
+  {
+    "data_medicao": "2026-12-25 23:15:00.0",
+    "data_medicao_manaus": "2026-12-25 22:15:00",
+    "nivel_cm": 334.0,
+    "nivel_m": 3.34,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 00:08:35.227"
+  },
+  {
+    "data_medicao": "2026-12-25 23:30:00.0",
+    "data_medicao_manaus": "2026-12-25 22:30:00",
+    "nivel_cm": 334.0,
+    "nivel_m": 3.34,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 00:08:35.227"
+  },
+  {
+    "data_medicao": "2026-12-25 23:45:00.0",
+    "data_medicao_manaus": "2026-12-25 22:45:00",
+    "nivel_cm": 334.0,
+    "nivel_m": 3.34,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 00:08:35.23"
+  },
+  {
+    "data_medicao": "2026-12-26 00:00:00.0",
+    "data_medicao_manaus": "2026-12-25 23:00:00",
+    "nivel_cm": 334.0,
+    "nivel_m": 3.34,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 00:08:35.23"
+  },
+  {
+    "data_medicao": "2026-12-26 00:15:00.0",
+    "data_medicao_manaus": "2026-12-25 23:15:00",
+    "nivel_cm": 334.0,
+    "nivel_m": 3.34,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 01:08:35.733"
+  },
+  {
+    "data_medicao": "2026-12-26 00:30:00.0",
+    "data_medicao_manaus": "2026-12-25 23:30:00",
+    "nivel_cm": 334.0,
+    "nivel_m": 3.34,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 01:08:35.743"
+  },
+  {
+    "data_medicao": "2026-12-26 00:45:00.0",
+    "data_medicao_manaus": "2026-12-25 23:45:00",
+    "nivel_cm": 334.0,
+    "nivel_m": 3.34,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 01:08:35.743"
+  },
+  {
+    "data_medicao": "2026-12-26 01:00:00.0",
+    "data_medicao_manaus": "2026-12-26 00:00:00",
+    "nivel_cm": 333.0,
+    "nivel_m": 3.33,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 01:08:35.757"
+  },
+  {
+    "data_medicao": "2026-12-26 01:15:00.0",
+    "data_medicao_manaus": "2026-12-26 00:15:00",
+    "nivel_cm": 333.0,
+    "nivel_m": 3.33,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 02:09:12.333"
+  },
+  {
+    "data_medicao": "2026-12-26 01:30:00.0",
+    "data_medicao_manaus": "2026-12-26 00:30:00",
+    "nivel_cm": 333.0,
+    "nivel_m": 3.33,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 02:09:12.337"
+  },
+  {
+    "data_medicao": "2026-12-26 01:45:00.0",
+    "data_medicao_manaus": "2026-12-26 00:45:00",
+    "nivel_cm": 333.0,
+    "nivel_m": 3.33,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 02:09:12.34"
+  },
+  {
+    "data_medicao": "2026-12-26 02:00:00.0",
+    "data_medicao_manaus": "2026-12-26 01:00:00",
+    "nivel_cm": 333.0,
+    "nivel_m": 3.33,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 02:09:12.343"
+  },
+  {
+    "data_medicao": "2026-12-26 02:15:00.0",
+    "data_medicao_manaus": "2026-12-26 01:15:00",
+    "nivel_cm": 333.0,
+    "nivel_m": 3.33,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 03:08:32.953"
+  },
+  {
+    "data_medicao": "2026-12-26 02:30:00.0",
+    "data_medicao_manaus": "2026-12-26 01:30:00",
+    "nivel_cm": 333.0,
+    "nivel_m": 3.33,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 03:08:32.957"
+  },
+  {
+    "data_medicao": "2026-12-26 02:45:00.0",
+    "data_medicao_manaus": "2026-12-26 01:45:00",
+    "nivel_cm": 333.0,
+    "nivel_m": 3.33,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 03:08:32.96"
+  },
+  {
+    "data_medicao": "2026-12-26 03:00:00.0",
+    "data_medicao_manaus": "2026-12-26 02:00:00",
+    "nivel_cm": 333.0,
+    "nivel_m": 3.33,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 03:08:32.967"
+  },
+  {
+    "data_medicao": "2026-12-26 03:15:00.0",
+    "data_medicao_manaus": "2026-12-26 02:15:00",
+    "nivel_cm": 333.0,
+    "nivel_m": 3.33,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 04:08:34.437"
+  },
+  {
+    "data_medicao": "2026-12-26 03:30:00.0",
+    "data_medicao_manaus": "2026-12-26 02:30:00",
+    "nivel_cm": 333.0,
+    "nivel_m": 3.33,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 04:08:34.44"
+  },
+  {
+    "data_medicao": "2026-12-26 03:45:00.0",
+    "data_medicao_manaus": "2026-12-26 02:45:00",
+    "nivel_cm": 333.0,
+    "nivel_m": 3.33,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 04:08:34.44"
+  },
+  {
+    "data_medicao": "2026-12-26 04:00:00.0",
+    "data_medicao_manaus": "2026-12-26 03:00:00",
+    "nivel_cm": 333.0,
+    "nivel_m": 3.33,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 04:08:34.443"
+  },
+  {
+    "data_medicao": "2026-12-26 04:15:00.0",
+    "data_medicao_manaus": "2026-12-26 03:15:00",
+    "nivel_cm": 332.0,
+    "nivel_m": 3.32,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 05:08:32.257"
+  },
+  {
+    "data_medicao": "2026-12-26 04:30:00.0",
+    "data_medicao_manaus": "2026-12-26 03:30:00",
+    "nivel_cm": 332.0,
+    "nivel_m": 3.32,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 05:08:32.26"
+  },
+  {
+    "data_medicao": "2026-12-26 04:45:00.0",
+    "data_medicao_manaus": "2026-12-26 03:45:00",
+    "nivel_cm": 332.0,
+    "nivel_m": 3.32,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 05:08:32.26"
+  },
+  {
+    "data_medicao": "2026-12-26 05:00:00.0",
+    "data_medicao_manaus": "2026-12-26 04:00:00",
+    "nivel_cm": 332.0,
+    "nivel_m": 3.32,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 05:08:32.263"
+  },
+  {
+    "data_medicao": "2026-12-26 05:15:00.0",
+    "data_medicao_manaus": "2026-12-26 04:15:00",
+    "nivel_cm": 332.0,
+    "nivel_m": 3.32,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 06:08:32.577"
+  },
+  {
+    "data_medicao": "2026-12-26 05:30:00.0",
+    "data_medicao_manaus": "2026-12-26 04:30:00",
+    "nivel_cm": 332.0,
+    "nivel_m": 3.32,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 06:08:32.58"
+  },
+  {
+    "data_medicao": "2026-12-26 05:45:00.0",
+    "data_medicao_manaus": "2026-12-26 04:45:00",
+    "nivel_cm": 332.0,
+    "nivel_m": 3.32,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 06:08:32.583"
+  },
+  {
+    "data_medicao": "2026-12-26 06:00:00.0",
+    "data_medicao_manaus": "2026-12-26 05:00:00",
+    "nivel_cm": 332.0,
+    "nivel_m": 3.32,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 06:08:32.583"
+  },
+  {
+    "data_medicao": "2026-12-26 06:15:00.0",
+    "data_medicao_manaus": "2026-12-26 05:15:00",
+    "nivel_cm": 332.0,
+    "nivel_m": 3.32,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 07:08:35.56"
+  },
+  {
+    "data_medicao": "2026-12-26 06:30:00.0",
+    "data_medicao_manaus": "2026-12-26 05:30:00",
+    "nivel_cm": 332.0,
+    "nivel_m": 3.32,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 07:08:35.57"
+  },
+  {
+    "data_medicao": "2026-12-26 06:45:00.0",
+    "data_medicao_manaus": "2026-12-26 05:45:00",
+    "nivel_cm": 332.0,
+    "nivel_m": 3.32,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 07:08:35.573"
+  },
+  {
+    "data_medicao": "2026-12-26 07:00:00.0",
+    "data_medicao_manaus": "2026-12-26 06:00:00",
+    "nivel_cm": 332.0,
+    "nivel_m": 3.32,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 07:08:35.573"
+  },
+  {
+    "data_medicao": "2026-12-26 07:15:00.0",
+    "data_medicao_manaus": "2026-12-26 06:15:00",
+    "nivel_cm": 331.0,
+    "nivel_m": 3.31,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 08:08:34.033"
+  },
+  {
+    "data_medicao": "2026-12-26 07:30:00.0",
+    "data_medicao_manaus": "2026-12-26 06:30:00",
+    "nivel_cm": 331.0,
+    "nivel_m": 3.31,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 08:08:34.043"
+  },
+  {
+    "data_medicao": "2026-12-26 07:45:00.0",
+    "data_medicao_manaus": "2026-12-26 06:45:00",
+    "nivel_cm": 331.0,
+    "nivel_m": 3.31,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 08:08:34.053"
+  },
+  {
+    "data_medicao": "2026-12-26 08:00:00.0",
+    "data_medicao_manaus": "2026-12-26 07:00:00",
+    "nivel_cm": 331.0,
+    "nivel_m": 3.31,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 08:08:34.07"
+  },
+  {
+    "data_medicao": "2026-12-26 08:15:00.0",
+    "data_medicao_manaus": "2026-12-26 07:15:00",
+    "nivel_cm": 331.0,
+    "nivel_m": 3.31,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 09:08:32.81"
+  },
+  {
+    "data_medicao": "2026-12-26 08:30:00.0",
+    "data_medicao_manaus": "2026-12-26 07:30:00",
+    "nivel_cm": 331.0,
+    "nivel_m": 3.31,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 09:08:32.813"
+  },
+  {
+    "data_medicao": "2026-12-26 08:45:00.0",
+    "data_medicao_manaus": "2026-12-26 07:45:00",
+    "nivel_cm": 331.0,
+    "nivel_m": 3.31,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 09:08:32.813"
+  },
+  {
+    "data_medicao": "2026-12-26 09:00:00.0",
+    "data_medicao_manaus": "2026-12-26 08:00:00",
+    "nivel_cm": 331.0,
+    "nivel_m": 3.31,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 09:08:32.817"
+  },
+  {
+    "data_medicao": "2026-12-26 09:15:00.0",
+    "data_medicao_manaus": "2026-12-26 08:15:00",
+    "nivel_cm": 331.0,
+    "nivel_m": 3.31,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 10:08:34.617"
+  },
+  {
+    "data_medicao": "2026-12-26 09:30:00.0",
+    "data_medicao_manaus": "2026-12-26 08:30:00",
+    "nivel_cm": 331.0,
+    "nivel_m": 3.31,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 10:08:34.62"
+  },
+  {
+    "data_medicao": "2026-12-26 09:45:00.0",
+    "data_medicao_manaus": "2026-12-26 08:45:00",
+    "nivel_cm": 331.0,
+    "nivel_m": 3.31,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 10:08:34.62"
+  },
+  {
+    "data_medicao": "2026-12-26 10:00:00.0",
+    "data_medicao_manaus": "2026-12-26 09:00:00",
+    "nivel_cm": 331.0,
+    "nivel_m": 3.31,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 10:08:34.623"
+  },
+  {
+    "data_medicao": "2026-12-26 10:15:00.0",
+    "data_medicao_manaus": "2026-12-26 09:15:00",
+    "nivel_cm": 330.0,
+    "nivel_m": 3.3,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 11:08:32.833"
+  },
+  {
+    "data_medicao": "2026-12-26 10:30:00.0",
+    "data_medicao_manaus": "2026-12-26 09:30:00",
+    "nivel_cm": 331.0,
+    "nivel_m": 3.31,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 11:08:32.84"
+  },
+  {
+    "data_medicao": "2026-12-26 10:45:00.0",
+    "data_medicao_manaus": "2026-12-26 09:45:00",
+    "nivel_cm": 330.0,
+    "nivel_m": 3.3,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 11:08:32.84"
+  },
+  {
+    "data_medicao": "2026-12-26 11:00:00.0",
+    "data_medicao_manaus": "2026-12-26 10:00:00",
+    "nivel_cm": 330.0,
+    "nivel_m": 3.3,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 11:08:32.843"
+  },
+  {
+    "data_medicao": "2026-12-26 11:15:00.0",
+    "data_medicao_manaus": "2026-12-26 10:15:00",
+    "nivel_cm": 330.0,
+    "nivel_m": 3.3,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 12:08:33.837"
+  },
+  {
+    "data_medicao": "2026-12-26 11:30:00.0",
+    "data_medicao_manaus": "2026-12-26 10:30:00",
+    "nivel_cm": 330.0,
+    "nivel_m": 3.3,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 12:08:33.837"
+  },
+  {
+    "data_medicao": "2026-12-26 11:45:00.0",
+    "data_medicao_manaus": "2026-12-26 10:45:00",
+    "nivel_cm": 330.0,
+    "nivel_m": 3.3,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 12:08:33.84"
+  },
+  {
+    "data_medicao": "2026-12-26 12:00:00.0",
+    "data_medicao_manaus": "2026-12-26 11:00:00",
+    "nivel_cm": 330.0,
+    "nivel_m": 3.3,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 12:08:33.84"
+  },
+  {
+    "data_medicao": "2026-12-26 12:15:00.0",
+    "data_medicao_manaus": "2026-12-26 11:15:00",
+    "nivel_cm": 330.0,
+    "nivel_m": 3.3,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 13:08:32.847"
+  },
+  {
+    "data_medicao": "2026-12-26 12:30:00.0",
+    "data_medicao_manaus": "2026-12-26 11:30:00",
+    "nivel_cm": 330.0,
+    "nivel_m": 3.3,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 13:08:32.85"
+  },
+  {
+    "data_medicao": "2026-12-26 12:45:00.0",
+    "data_medicao_manaus": "2026-12-26 11:45:00",
+    "nivel_cm": 330.0,
+    "nivel_m": 3.3,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 13:08:32.85"
+  },
+  {
+    "data_medicao": "2026-12-26 13:00:00.0",
+    "data_medicao_manaus": "2026-12-26 12:00:00",
+    "nivel_cm": 330.0,
+    "nivel_m": 3.3,
+    "status_cota": "0",
+    "data_atualizacao_ana": "2026-12-26 13:08:32.853"
   }
 ]
